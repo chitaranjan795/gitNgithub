@@ -4,3 +4,6 @@
     c. local repository
     d. remote repository
     
+git switch -C <branch name>: it is used to create a branch and switch to that branch.
+git branch -D <branch name>: Used to delete the branch
+git push origin --delete feature-login: used to delte from remote/github.
